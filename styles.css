@@ -15,6 +15,9 @@
     --accent-bright: #3D8BEA;
     --accent-dim: rgba(18, 115, 230, 0.1);
     --success: #1A7F4E;
+    --progress: #B45309;
+    --progress-dim: rgba(245, 158, 11, 0.14);
+    --progress-border: rgba(217, 119, 6, 0.55);
 
     --text: #17233A;
     --text-secondary: #4A5872;
@@ -58,6 +61,9 @@ html.dark {
     --accent-bright: #79BBFF;
     --accent-dim: rgba(88, 166, 255, 0.14);
     --success: #4ADE80;
+    --progress: #FBBF24;
+    --progress-dim: rgba(251, 191, 36, 0.14);
+    --progress-border: rgba(251, 191, 36, 0.55);
 
     --text: #E6EDF7;
     --text-secondary: #97A5BB;
@@ -808,6 +814,18 @@ h1, h2, h3, h4 {
 .dev-btn.small {
     padding: 0.55rem 1.15rem;
     font-size: 0.78rem;
+}
+
+/* In-progress (amber) variants */
+.game-year.in-progress,
+.dev-btn.in-progress {
+    color: var(--progress);
+    border-color: var(--progress-border);
+    background: var(--progress-dim);
+}
+
+.dev-btn.in-progress:hover {
+    background: var(--progress-dim);
 }
 
 /* ========================================
